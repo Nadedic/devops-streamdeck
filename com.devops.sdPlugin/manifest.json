@@ -1,0 +1,184 @@
+{
+	"Name": "DevOps Tools",
+	"Description": "Git and Docker operations for developers - smart workflows with real-time status",
+	"Author": "Ahmed Mahmoud",
+	"Version": "1.0.0.0",
+	"Icon": "imgs/plugin/icon",
+	"URL": "https://github.com/yourusername/devops-streamdeck",
+	"UUID": "com.devops",
+	"CodePath": "bin/plugin.js",
+	"Category": "DevOps Tools",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.0"
+	},
+	"Actions": [
+		{
+			"Name": "Branch Status",
+			"UUID": "com.devops.git.branchstatus",
+			"Icon": "imgs/actions/git/branch-status",
+			"Tooltip": "Display current Git branch and file status",
+			"PropertyInspectorPath": "pi/workspace-selector.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/git/branch-status"
+				}
+			]
+		},
+		{
+			"Name": "Branch Switch",
+			"UUID": "com.devops.git.branchswitch",
+			"Icon": "imgs/actions/git/branch-switch",
+			"Tooltip": "Quick switch between Git branches",
+			"PropertyInspectorPath": "pi/branch-switch.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/git/branch-switch"
+				}
+			]
+		},
+		{
+			"Name": "Smart Commit",
+			"UUID": "com.devops.git.commit",
+			"Icon": "imgs/actions/git/commit",
+			"Tooltip": "Auto-stage modified files and commit",
+			"PropertyInspectorPath": "pi/workspace-selector.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/git/commit"
+				}
+			]
+		},
+		{
+			"Name": "Smart Push",
+			"UUID": "com.devops.git.push",
+			"Icon": "imgs/actions/git/push",
+			"Tooltip": "Safely push commits to remote",
+			"PropertyInspectorPath": "pi/workspace-selector.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/git/push"
+				}
+			]
+		},
+		{
+			"Name": "Pull",
+			"UUID": "com.devops.git.pull",
+			"Icon": "imgs/actions/git/pull",
+			"Tooltip": "Pull latest changes from remote",
+			"PropertyInspectorPath": "pi/workspace-selector.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/git/pull"
+				}
+			]
+		},
+		{
+			"Name": "Sync Status",
+			"UUID": "com.devops.git.syncstatus",
+			"Icon": "imgs/actions/git/sync-status",
+			"Tooltip": "Show ahead/behind commit count",
+			"PropertyInspectorPath": "pi/workspace-selector.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/git/sync-status"
+				}
+			]
+		},
+		{
+			"Name": "Compose Status",
+			"UUID": "com.devops.docker.composestatus",
+			"Icon": "imgs/actions/docker/compose-status",
+			"Tooltip": "Show Docker Compose services health",
+			"PropertyInspectorPath": "pi/compose-config.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/docker/compose-status"
+				}
+			]
+		},
+		{
+			"Name": "Compose Up",
+			"UUID": "com.devops.docker.composeup",
+			"Icon": "imgs/actions/docker/compose-up",
+			"Tooltip": "Start Docker Compose stack with build",
+			"PropertyInspectorPath": "pi/compose-config.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/docker/compose-up"
+				}
+			]
+		},
+		{
+			"Name": "Compose Down",
+			"UUID": "com.devops.docker.composedown",
+			"Icon": "imgs/actions/docker/compose-down",
+			"Tooltip": "Stop Docker Compose stack",
+			"PropertyInspectorPath": "pi/compose-config.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/docker/compose-down"
+				}
+			]
+		},
+		{
+			"Name": "Compose Restart",
+			"UUID": "com.devops.docker.composerestart",
+			"Icon": "imgs/actions/docker/compose-restart",
+			"Tooltip": "Restart specific Docker Compose service",
+			"PropertyInspectorPath": "pi/compose-config.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/docker/compose-restart"
+				}
+			]
+		},
+		{
+			"Name": "Image Build",
+			"UUID": "com.devops.docker.imagebuild",
+			"Icon": "imgs/actions/docker/image-build",
+			"Tooltip": "Build Docker images with progress",
+			"PropertyInspectorPath": "pi/compose-config.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/docker/image-build"
+				}
+			]
+		},
+		{
+			"Name": "Image Prune",
+			"UUID": "com.devops.docker.imageprune",
+			"Icon": "imgs/actions/docker/image-prune",
+			"Tooltip": "Remove unused Docker images",
+			"PropertyInspectorPath": "pi/compose-config.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/actions/docker/image-prune"
+				}
+			]
+		}
+	]
+}
